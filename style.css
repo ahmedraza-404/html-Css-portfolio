@@ -124,9 +124,10 @@ button {
 }
 
 .projectcontainer {
-  background-color: #a2e4b8;
+  background-color: #A3DC9A;
   width: 100%;
-  display: inline-block;
+  display: flex;
+  flex-direction: column;
 }
 
 .projectcontainer > h2 {
@@ -141,6 +142,8 @@ button {
 
 .project-img {
   height: 200px;
+  width: 400;
+  
 }
 
 .bottomcontainer {
@@ -256,7 +259,11 @@ height: 80vh;
     font-size: 15px;
   }
 
-  .card >p {
-    font-size: 15px;
+  .project-img {
+    width: 350px;
+  }
+
+  .skill-container > h2{
+    font-size: 2rem;
   }
 }
