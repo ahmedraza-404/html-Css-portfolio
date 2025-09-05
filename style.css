@@ -91,7 +91,6 @@ button {
 .skill-container > h2 {
   font-size: 3rem;
   text-align: center;
-  
 }
 
 .tile-image {
@@ -124,26 +123,25 @@ button {
 }
 
 .projectcontainer {
-  background-color: #A3DC9A;
+  background-color: #a3dc9a;
   width: 100%;
   display: flex;
   flex-direction: column;
 }
+
+  .project1,
+  .project2 {
+    padding: 30px;
+  }
 
 .projectcontainer > h2 {
   font-size: 2.5rem;
   text-align: center;
 }
 
-.project1,
-.project2 {
-  padding-left: 20px;
-}
-
 .project-img {
   height: 200px;
   width: 400;
-  
 }
 
 .bottomcontainer {
@@ -189,7 +187,7 @@ footer {
   .topcontainer {
     padding-top: 150px;
     width: 100%;
-height: 80vh;
+    height: 80vh;
   }
   .name {
     font-size: 3rem;
@@ -204,7 +202,7 @@ height: 80vh;
   }
 
   .resume {
-    font-size: 1.2rem;
+    font-size: 1rem;
   }
 
   .middlecontainer > h2 {
@@ -243,6 +241,15 @@ height: 80vh;
     margin: auto;
   }
 
+  .projectcontainer {
+    width: 100%;
+    display: flex;
+  }
+
+  .project1,
+  .project2 {
+    padding: 50px 50px 0 50px;
+  }
   .projectcontainer > h2 {
     font-size: 2rem;
     text-align: center;
@@ -253,17 +260,24 @@ height: 80vh;
   }
   .project-title {
     font-size: 20px;
+    text-align: left;
   }
 
   .project-description {
     font-size: 15px;
+    text-align: justify;
   }
 
   .project-img {
-    width: 350px;
+    height: 200px;
+    width: 100%;
+    display: inline;
+
+    padding: 0%;
+    margin-left: 0%;
   }
 
-  .skill-container > h2{
+  .skill-container > h2 {
     font-size: 2rem;
   }
 }
